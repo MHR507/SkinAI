@@ -1,0 +1,47 @@
+{
+  "project_info": {
+    "project_number": "529753881746",
+    "project_id": "skinai-a3f1f",
+    "storage_bucket": "skinai-a3f1f.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:529753881746:android:aa585220475c22d2007a4b",
+        "android_client_info": {
+          "package_name": "com.example.skinai"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "529753881746-vahgjq7pnjfnm1mbjeflnu8bu46ojcai.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.skinai",
+            "certificate_hash": "dc064393a355ef7a5156fc39aaa94b9d9939597d"
+          }
+        },
+        {
+          "client_id": "529753881746-li9o89f1qrrapoasmvriml8c2d85kn3t.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDEtrHjZ-rq_-Qw_d9juA20Jync-JPdz7Q"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "529753881746-li9o89f1qrrapoasmvriml8c2d85kn3t.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
